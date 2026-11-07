@@ -517,16 +517,16 @@ export const serviceLines = [
     },
     shortName: { fr: "Formation des équipes", en: "Team training" },
     short: {
-      fr: "Gestion de projet et management d'équipe, IA pour les chefs de projet, outils numériques et IA au travail, carrière & employabilité.",
-      en: "Project and team management, AI for project managers, digital tools and AI at work, career & employability.",
+      fr: "Gestion de projet et management d'équipe, IA pour les chefs de projet, outils numériques et IA au travail, carrière & employabilité, anglais professionnel.",
+      en: "Project and team management, AI for project managers, digital tools and AI at work, career & employability, professional English.",
     },
     summary: {
       fr: "Des formations pratiques pour les équipes des entreprises et des organisations, conçues et animées par un chef de projet certifié PMP®, avec des méthodes alignées sur les standards internationaux du PMI : gérer des projets, diriger une équipe, travailler avec l'IA et préparer les jeunes à l'emploi.",
       en: "Practical training for business and organization teams, designed and delivered by a PMP®-certified project manager, with methods aligned with PMI's international standards: managing projects, leading a team, working with AI and preparing young people for work.",
     },
     who: {
-      fr: "Équipes d'entreprises et d'organisations ; universités et projets d'emploi des jeunes ; professionnels et jeunes diplômés (Pack Carrière).",
-      en: "Business and organization teams; universities and youth-employment projects; professionals and recent graduates (Career Pack).",
+      fr: "Équipes d'entreprises et d'organisations ; universités et projets d'emploi des jeunes ; professionnels et jeunes diplômés (Pack Carrière, coaching en anglais professionnel).",
+      en: "Business and organization teams; universities and youth-employment projects; professionals and recent graduates (Career Pack, professional English coaching).",
     },
     includes: [
       {
@@ -552,8 +552,9 @@ export const serviceLines = [
         soon: true,
       },
       {
-        fr: "Communication professionnelle en anglais pour équipes : pour les organisations uniquement, sur devis",
-        en: "Professional English communication for teams: organizations only, quoted",
+        fr: "Anglais professionnel : coaching individuel pour cadres et professionnels (adultes), en séance ou en situation réelle, et programmes pour équipes, sur devis",
+        en: "Professional English: one-to-one coaching for managers and professionals (adults), in sessions or in real-life situations, and programmes for teams, quoted",
+        soon: true,
       },
     ],
     pricing: {
@@ -728,8 +729,8 @@ export const networkLinks = [
     label: { fr: "Programme de Djigui-Ba-Mali", en: "Djigui-Ba-Mali programme" },
     url: "https://bighopemali.com",
     description: {
-      fr: "Programme de Djigui-Ba-Mali : club d'anglais gratuit (anglais pour le DEF et le Bac, TOEFL et anglais pour les bourses, anglais professionnel), fondé en novembre 2022, membre du Malian English Clubs Council.",
-      en: "A Djigui-Ba-Mali programme: free English club (English for the DEF and Bac, TOEFL and English for scholarships, professional English), founded in November 2022, member of the Malian English Clubs Council.",
+      fr: "Programme de Djigui-Ba-Mali : club d'anglais gratuit (anglais pour le DEF, le Bac, le TOEFL et les bourses), fondé en novembre 2022, membre du Malian English Clubs Council.",
+      en: "A Djigui-Ba-Mali programme: free English club (English for the DEF, the Bac, the TOEFL and scholarships), founded in November 2022, member of the Malian English Clubs Council.",
     },
   },
   {
@@ -825,6 +826,7 @@ export const launchPriceItems = [
   { code: "02", pillar: { fr: "Formation", en: "Training" }, service: { fr: "L'IA pour les chefs de projet", en: "AI for project managers" }, regular: { fr: "Sur demande", en: "On request" }, launch: { fr: "Sur demande", en: "On request" } },
   { code: "02", pillar: { fr: "Formation", en: "Training" }, service: { fr: "Pack Carrière (Essentiel · Pro · Complet)", en: "Career Pack (Essentiel · Pro · Complet)" }, regular: { fr: "Sur demande", en: "On request" }, launch: { fr: "Sur demande", en: "On request" } },
   { code: "02", pillar: { fr: "Formation", en: "Training" }, service: { fr: "Programmes d'employabilité (organisations)", en: "Employability programmes (organizations)" }, regular: { fr: "Sur devis", en: "Quoted" }, launch: { fr: "Sur devis", en: "Quoted" } },
+  { code: "02", pillar: { fr: "Formation", en: "Training" }, service: { fr: "Anglais professionnel (coaching individuel, programmes pour équipes)", en: "Professional English (one-to-one coaching, team programmes)" }, regular: { fr: "Sur devis", en: "Quoted" }, launch: { fr: "Sur devis", en: "Quoted" } },
   { code: "03", pillar: { fr: "Numérique", en: "Digital" }, service: { fr: "Pack Visible (Essentiel · Pro · Complet)", en: "Get found pack (Essentiel · Pro · Complet)" }, regular: { fr: "Sur demande", en: "On request" }, launch: { fr: "Sur demande", en: "On request" } },
   { code: "03", pillar: { fr: "Numérique", en: "Digital" }, service: { fr: "Suivi mensuel des réseaux sociaux", en: "Monthly social media management" }, regular: { fr: "Sur demande", en: "On request" }, launch: { fr: "Sur demande", en: "On request" } },
   { code: "03", pillar: { fr: "Numérique", en: "Digital" }, service: { fr: "Sites web et applications web (PWA)", en: "Websites and web apps (PWA)" }, regular: { fr: "Sur devis", en: "Quoted" }, launch: { fr: "Sur devis", en: "Quoted" } },
