@@ -69,8 +69,8 @@ export const uiStrings = {
       en: "We help businesses, organizations (NGOs, schools and universities), and diaspora families deliver their projects successfully: launching and managing a business, building with confidence, developing their people, and going digital with AI and automation.",
     },
     credLine: {
-      fr: "BOURSIER FULBRIGHT · MBA (UF) · CERTIFIÉ PMP® · ADMIS EN DOCTORAT (UF, 2027)",
-      en: "FULBRIGHT SCHOLAR · MBA (UF) · PMP® CERTIFIED · ADMITTED TO PHD (UF, 2027)",
+      fr: "BOURSIER FULBRIGHT · MBA (UF) · CERTIFIÉ PMP®",
+      en: "FULBRIGHT SCHOLAR · MBA (UF) · PMP® CERTIFIED",
     },
     blueprintTag: { fr: "Périmètre d'intervention", en: "Scope of Engagement" },
     blueprintTitle: {
@@ -189,8 +189,8 @@ export const uiStrings = {
     credEyebrow: { fr: "Le fondateur", en: "The founder" },
     credTitle: { fr: "Mahamadou Kane", en: "Mahamadou Kane" },
     credText: {
-      fr: "Mahamadou Kane a fondé bekaSOBA en 2021 et le dirige. Chef de projet certifié PMP® et boursier Fulbright, il est titulaire d'un MBA (Business Analytics) de l'Université de Floride (2026) et d'un master en management des projets et des organisations (TechnoLAB-ISTA, 2023). Il est admis en doctorat à l'Université de Floride (IA appliquée à la gestion de projets de construction), à partir d'août 2027. De 2019 à 2023, il a représenté le maître d'ouvrage sur 5 projets résidentiels à Bamako, avec plus de 300 ouvriers et artisans encadrés au total. Aux États-Unis, il a suivi le programme de développement du leadership – gestion de projet de Bhild LLC (2025). Il a aussi enseigné à l'université (TechnoLAB-ISTA, 2023).",
-      en: "Mahamadou Kane founded bekaSOBA in 2021 and leads it. A PMP®-certified project manager and Fulbright Scholar, he holds an MBA (Business Analytics) from the University of Florida (2026) and a master's in management of projects and organizations (TechnoLAB-ISTA, 2023). He has been admitted to the PhD at the University of Florida (AI applied to construction project management), starting August 2027. From 2019 to 2023 he represented the owner on 5 residential projects in Bamako, supervising more than 300 workers and craftsmen in total. In the United States, he completed Bhild LLC's Leadership Development Program – Project Management (2025). He has also taught at university level (TechnoLAB-ISTA, 2023).",
+      fr: "Mahamadou Kane a fondé bekaSOBA en 2021 et le dirige. Chef de projet certifié PMP® et boursier Fulbright, il est titulaire d'un MBA (Business Analytics) de l'Université de Floride (2026) et d'un master en management des projets et des organisations (TechnoLAB-ISTA, 2023). De 2019 à 2023, il a représenté le maître d'ouvrage sur 5 projets résidentiels à Bamako, avec plus de 300 ouvriers et artisans encadrés au total. Aux États-Unis, il a suivi le programme de développement du leadership – gestion de projet de Bhild LLC (2025). Il a aussi enseigné à l'université (TechnoLAB-ISTA, 2023).",
+      en: "Mahamadou Kane founded bekaSOBA in 2021 and leads it. A PMP®-certified project manager and Fulbright Scholar, he holds an MBA (Business Analytics) from the University of Florida (2026) and a master's in management of projects and organizations (TechnoLAB-ISTA, 2023). From 2019 to 2023 he represented the owner on 5 residential projects in Bamako, supervising more than 300 workers and craftsmen in total. In the United States, he completed Bhild LLC's Leadership Development Program – Project Management (2025). He has also taught at university level (TechnoLAB-ISTA, 2023).",
     },
     languages: {
       fr: "Langues : français (bilingue) · anglais (compétence professionnelle complète) · bambara (langue maternelle) · arabe (compétence professionnelle limitée)",
@@ -450,7 +450,6 @@ export const credentials = [
   { fr: "MBA (Business Analytics), Université de Floride, 2026", en: "MBA (Business Analytics), University of Florida, 2026" },
   { fr: "Certifié PMP® (n° 4313639, 2026–2029)", en: "PMP® certified (No. 4313639, 2026–2029)" },
   { fr: "Master en management des projets et des organisations, TechnoLAB-ISTA, 2023", en: "Master's in Management of Projects and Organizations, TechnoLAB-ISTA, 2023" },
-  { fr: "Admis en doctorat (IA appliquée à la gestion de projets de construction), Université de Floride, début août 2027", en: "Admitted to the PhD (AI applied to construction project management), University of Florida, starting August 2027" },
 ];
 
 export const aboutCredentials = [
