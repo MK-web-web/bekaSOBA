@@ -121,7 +121,7 @@ export const uiStrings = {
     },
     networkText: {
       fr: "Mahamadou Kane a aussi fondé l'association Djigui-Ba-Mali (à but non lucratif), qui mène les programmes SoKalan, HairaiBA et Big Hope Mali English Club. L'association est indépendante de bekaSOBA.",
-      en: "Mahamadou Kane also founded Djigui-Ba-Mali, a non-profit association that runs the SoKalan, HairaiBA and Big Hope Mali English Club programmes. The association is independent of bekaSOBA.",
+      en: "Mahamadou Kane also founded Djigui-Ba-Mali, a non-profit association that runs the SoKalan, HairaiBA and Big Hope Mali English Club programs. The association is independent of bekaSOBA.",
     },
     networkLink: { fr: "Découvrir le fondateur →", en: "Meet the founder →" },
     featuredEyebrow: { fr: "Offres phares", en: "Featured offers" },
@@ -211,7 +211,7 @@ export const uiStrings = {
     },
     networkText: {
       fr: "Mahamadou Kane a aussi fondé l'association Djigui-Ba-Mali (à but non lucratif), qui mène les programmes SoKalan, HairaiBA et Big Hope Mali English Club. L'association est indépendante de bekaSOBA.",
-      en: "Mahamadou Kane also founded Djigui-Ba-Mali, a non-profit association that runs the SoKalan, HairaiBA and Big Hope Mali English Club programmes. The association is independent of bekaSOBA.",
+      en: "Mahamadou Kane also founded Djigui-Ba-Mali, a non-profit association that runs the SoKalan, HairaiBA and Big Hope Mali English Club programs. The association is independent of bekaSOBA.",
     },
     founderProfileText: {
       fr: "Parcours complet, enseignement et engagement communautaire du fondateur.",
@@ -402,7 +402,7 @@ export const clientTypes = [
     },
     detail: {
       fr: "ONG, associations, coopératives, projets financés par des bailleurs, écoles et universités, organismes publics : gestion de projet, formation des équipes, programmes d'employabilité, outils numériques.",
-      en: "NGOs, associations, cooperatives, donor-funded projects, schools and universities, public bodies: project management, team training, employability programmes, digital tools.",
+      en: "NGOs, associations, cooperatives, donor-funded projects, schools and universities, public bodies: project management, team training, employability programs, digital tools.",
     },
   },
   {
@@ -538,12 +538,12 @@ export const serviceLines = [
         soon: true,
       },
       {
-        fr: "Outils numériques et IA au travail : Excel pour les budgets et les rapports, Google Workspace, Canva, ChatGPT pour les rapports, les e-mails et les comptes rendus, automatisation des tâches administratives",
-        en: "Digital tools and AI at work: Excel for budgets and reporting, Google Workspace, Canva, ChatGPT for reports, emails and meeting notes, automating admin tasks",
+        fr: "Outils numériques et IA au travail : Excel pour les budgets et les rapports, Google Workspace, Canva, assistants IA (ChatGPT, Claude, Copilot, Gemini) pour les rapports, les e-mails et les comptes rendus, automatisation des tâches administratives",
+        en: "Digital tools and AI at work: Excel for budgets and reporting, Google Workspace, Canva, AI assistants (ChatGPT, Claude, Copilot, Gemini) for reports, emails and meeting notes, automating admin tasks",
       },
       {
         fr: "Carrière & employabilité, pour les organisations : programmes d'employabilité pour universités, ONG et projets d'emploi des jeunes (ateliers CV et lettre, LinkedIn, simulations d'entretien, méthode de recherche d'emploi, suivi des placements). Sur devis.",
-        en: "Career & employability, for organizations: employability programmes for universities, NGOs and youth-employment projects (CV and cover-letter workshops, LinkedIn, mock interviews, job-search method, placement tracking). Quoted.",
+        en: "Career & employability, for organizations: employability programs for universities, NGOs and youth-employment projects (CV and cover-letter workshops, LinkedIn, mock interviews, job-search method, placement tracking). Quoted.",
       },
       {
         fr: "Carrière & employabilité, pour les particuliers : Pack Carrière en 3 formules (Essentiel : CV + lettre de motivation · Pro : + profil LinkedIn · Complet : + coaching d'entretien), variante candidature bourse ou université",
@@ -552,13 +552,13 @@ export const serviceLines = [
       },
       {
         fr: "Anglais professionnel : coaching individuel pour cadres et professionnels (adultes), en séance ou en situation réelle, et programmes pour équipes, sur devis",
-        en: "Professional English: one-to-one coaching for managers and professionals (adults), in sessions or in real-life situations, and programmes for teams, quoted",
+        en: "Professional English: one-to-one coaching for managers and professionals (adults), in sessions or in real-life situations, and programs for teams, quoted",
         soon: true,
       },
     ],
     pricing: {
       fr: "Forfaits fixes par module ou parcours ; tarifs de groupe pour les équipes ; programmes d'organisation sur devis.",
-      en: "Fixed packages per module or track; group rates for teams; organization programmes quoted.",
+      en: "Fixed packages per module or track; group rates for teams; organization programs quoted.",
     },
   },
   {
@@ -719,17 +719,17 @@ export const networkLinks = [
     url: "https://djiguibamali.org",
     description: {
       fr: "Association à but non lucratif, active depuis 2015 et enregistrée en 2022. Programmes : SoKalan (soutien scolaire gratuit), HairaiBA (entretien des espaces communautaires) et Big Hope Mali English Club (club d'anglais gratuit).",
-      en: "Non-profit association, active since 2015 and registered in 2022. Programmes: SoKalan (free school support), HairaiBA (upkeep of shared community spaces) and Big Hope Mali English Club (free English club).",
+      en: "Non-profit association, active since 2015 and registered in 2022. Programs: SoKalan (free school support), HairaiBA (upkeep of shared community spaces) and Big Hope Mali English Club (free English club).",
     },
   },
   {
     kind: "sister" as const,
     name: "Big Hope Mali English Club",
-    label: { fr: "Programme de Djigui-Ba-Mali", en: "Djigui-Ba-Mali programme" },
+    label: { fr: "Programme de Djigui-Ba-Mali", en: "Djigui-Ba-Mali program" },
     url: "https://bighopemali.com",
     description: {
       fr: "Programme de Djigui-Ba-Mali : club d'anglais gratuit (anglais pour le DEF, le Bac, le TOEFL et les bourses), fondé en novembre 2022, membre du Malian English Clubs Council.",
-      en: "A Djigui-Ba-Mali programme: free English club (English for the DEF, the Bac, the TOEFL and scholarships), founded in November 2022, member of the Malian English Clubs Council.",
+      en: "A Djigui-Ba-Mali program: free English club (English for the DEF, the Bac, the TOEFL and scholarships), founded in November 2022, member of the Malian English Clubs Council.",
     },
   },
   {
@@ -768,6 +768,7 @@ export const contact = {
     { fr: "Établissements scolaires", en: "Schools" },
     { fr: "Formation des équipes", en: "Team training" },
     { fr: "Carrière & employabilité", en: "Career & employability" },
+    { fr: "Anglais professionnel", en: "Professional English" },
     { fr: "Pack Visible ou réseaux sociaux", en: "Get found pack or social media" },
     { fr: "Site web, application ou automatisation", en: "Website, app or automation" },
     { fr: "Studio création (logo, cartes, affiches)", en: "Creative studio (logo, cards, posters)" },
@@ -824,8 +825,8 @@ export const launchPriceItems = [
   { code: "02", pillar: { fr: "Formation", en: "Training" }, service: { fr: "Excel pour professionnels (6 × 2 h)", en: "Excel for professionals (6 × 2 h)" }, regular: { fr: "50 000 / pers.", en: "50,000 / person" }, launch: { fr: "40 000 / pers.", en: "40,000 / person" } },
   { code: "02", pillar: { fr: "Formation", en: "Training" }, service: { fr: "L'IA pour les chefs de projet", en: "AI for project managers" }, regular: { fr: "Sur demande", en: "On request" }, launch: { fr: "Sur demande", en: "On request" } },
   { code: "02", pillar: { fr: "Formation", en: "Training" }, service: { fr: "Pack Carrière (Essentiel · Pro · Complet)", en: "Career Pack (Essentiel · Pro · Complet)" }, regular: { fr: "Sur demande", en: "On request" }, launch: { fr: "Sur demande", en: "On request" } },
-  { code: "02", pillar: { fr: "Formation", en: "Training" }, service: { fr: "Programmes d'employabilité (organisations)", en: "Employability programmes (organizations)" }, regular: { fr: "Sur devis", en: "Quoted" }, launch: { fr: "Sur devis", en: "Quoted" } },
-  { code: "02", pillar: { fr: "Formation", en: "Training" }, service: { fr: "Anglais professionnel (coaching individuel, programmes pour équipes)", en: "Professional English (one-to-one coaching, team programmes)" }, regular: { fr: "Sur devis", en: "Quoted" }, launch: { fr: "Sur devis", en: "Quoted" } },
+  { code: "02", pillar: { fr: "Formation", en: "Training" }, service: { fr: "Programmes d'employabilité (organisations)", en: "Employability programs (organizations)" }, regular: { fr: "Sur devis", en: "Quoted" }, launch: { fr: "Sur devis", en: "Quoted" } },
+  { code: "02", pillar: { fr: "Formation", en: "Training" }, service: { fr: "Anglais professionnel (coaching individuel, programmes pour équipes)", en: "Professional English (one-to-one coaching, team programs)" }, regular: { fr: "Sur devis", en: "Quoted" }, launch: { fr: "Sur devis", en: "Quoted" } },
   { code: "03", pillar: { fr: "Numérique", en: "Digital" }, service: { fr: "Pack Visible (Essentiel · Pro · Complet)", en: "Get found pack (Essentiel · Pro · Complet)" }, regular: { fr: "Sur demande", en: "On request" }, launch: { fr: "Sur demande", en: "On request" } },
   { code: "03", pillar: { fr: "Numérique", en: "Digital" }, service: { fr: "Suivi mensuel des réseaux sociaux", en: "Monthly social media management" }, regular: { fr: "Sur demande", en: "On request" }, launch: { fr: "Sur demande", en: "On request" } },
   { code: "03", pillar: { fr: "Numérique", en: "Digital" }, service: { fr: "Sites web et applications web (PWA)", en: "Websites and web apps (PWA)" }, regular: { fr: "Sur devis", en: "Quoted" }, launch: { fr: "Sur devis", en: "Quoted" } },
@@ -937,9 +938,9 @@ export const businessPage = {
     services: [
       { title: { fr: "Construction de A à Z", en: "Construction from A to Z" }, href: "/services/construction-advisory" },
       { title: { fr: "Établissements scolaires", en: "Schools" }, href: "/services/conseil" },
-      { title: { fr: "Programmes d'employabilité", en: "Employability programmes" }, href: "/services/formation" },
+      { title: { fr: "Programmes d'employabilité", en: "Employability programs" }, href: "/services/formation" },
       { title: { fr: "Formation des équipes (gestion de projet, IA, outils numériques)", en: "Team training (project management, AI, digital tools)" }, href: "/services/formation" },
-      { title: { fr: "Communication professionnelle en anglais pour équipes (sur devis)", en: "Professional English communication for teams (quoted)" }, href: "/services/formation" },
+      { title: { fr: "Anglais professionnel (sur devis)", en: "Professional English (quoted)" }, href: "/services/formation" },
       { title: { fr: "Automatisation & solutions IA", en: "Automation & AI solutions" }, href: "/services/numerique" },
     ],
   },
