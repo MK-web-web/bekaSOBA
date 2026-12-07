@@ -6,6 +6,7 @@ import BogolanDivider from "@/components/BogolanDivider";
 import ServiceCard from "@/components/ServiceCard";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import LaunchPriceTable from "@/components/LaunchPriceTable";
+import PackVisibleOffers from "@/components/PackVisibleOffers";
 import ComingSoonBadge from "@/components/ComingSoonBadge";
 import { serviceLines, servicePages, uiStrings, launchPriceLabels } from "@/lib/content";
 import { useLanguage } from "@/lib/i18n";
@@ -106,6 +107,8 @@ export default function ServiceDetail({ service }: { service: Service }) {
           </div>
         </Container>
       </section>
+
+      {service.slug === "numerique" && <PackVisibleOffers />}
 
       <section className="py-20">
         <Container>

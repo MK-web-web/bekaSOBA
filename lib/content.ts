@@ -54,6 +54,7 @@ export const uiStrings = {
   },
   badges: {
     comingSoon: { fr: "Bientôt", en: "Coming soon" },
+    recommended: { fr: "Recommandé", en: "Recommended" },
   },
   home: {
     eyebrow: {
@@ -234,8 +235,8 @@ export const uiStrings = {
       en: "Transparent, fair, and aligned with results.",
     },
     sub: {
-      fr: "Nos prix de lancement sont en vigueur au moins jusqu'au 31 décembre 2026. Les services standard ont un prix fixe (tableau ci-dessous) ; les packs à formules et les missions de conseil sont chiffrés sur demande, après une consultation gratuite de 30 minutes.",
-      en: "Our launch prices apply at least until 31 December 2026. Standard services have a fixed price (table below); tiered packs and consulting assignments are quoted on request, after a free 30-minute consultation.",
+      fr: "Prix de lancement valables jusqu'au 30 avril 2027 ou pour les 10 premiers clients, au premier des deux termes. Les services standard ont un prix fixe (tableau ci-dessous) ; les packs à formules et les missions de conseil sont chiffrés sur demande, après une consultation gratuite de 30 minutes.",
+      en: "Launch prices valid through April 30, 2027, or for the first 10 clients, whichever comes first. Standard services have a fixed price (table below); tiered packs and consulting assignments are quoted on request, after a free 30-minute consultation.",
     },
     byServiceEyebrow: { fr: "Par pilier", en: "By pillar" },
     byServiceTitle: {
@@ -587,10 +588,6 @@ export const serviceLines = [
         en: "Automation & AI solutions: WhatsApp auto-replies and assistants, automatic quote → invoice → receipt, live Google Sheets dashboards, web apps with AI features",
       },
       {
-        fr: "Pack Visible (Essentiel · Pro · Complet) : fiche Google Maps, WhatsApp Business, pages Facebook, Instagram, TikTok et LinkedIn de l'entreprise, photos de la boutique ou des produits, site d'une page",
-        en: "Get found pack (Essentiel · Pro · Complet): Google Maps listing, WhatsApp Business, business Facebook, Instagram, TikTok and LinkedIn pages, shop or product photos, one-page site",
-      },
-      {
         fr: "Suivi mensuel des réseaux sociaux : publications, réponses aux messages, rapport mensuel ; pour les entreprises uniquement",
         en: "Monthly social media management: posts, message replies, monthly report; businesses only",
         soon: true,
@@ -812,8 +809,67 @@ export const homeFeaturedOffers = [
   },
 ];
 
+export const packVisibleTitle = { fr: "Pack Visible", en: "Get found pack" };
+export const starterOffersTitle = { fr: "Offres d'entrée", en: "Starter offers" };
+
+export const packVisibleOffers = [
+  {
+    title: {
+      fr: "Pack Essentiel — Être trouvé et contacté facilement",
+      en: "Essentials Pack — Get found and contacted easily",
+    },
+    detail: {
+      fr: "Fiche d'établissement Google · WhatsApp Business (compte professionnel + catalogue) · page Facebook professionnelle · prise en main.",
+      en: "Google Business Profile · WhatsApp Business (business account + catalog) · professional Facebook Page · hands-on training.",
+    },
+    regular: { fr: "65 000 FCFA", en: "65,000 FCFA" },
+    launch: { fr: "50 000 FCFA", en: "50,000 FCFA" },
+  },
+  {
+    title: {
+      fr: "Pack Pro — Être professionnel partout où vos clients vous cherchent",
+      en: "Pro Pack — Look professional wherever your clients look",
+    },
+    detail: {
+      fr: "Tout le Pack Essentiel + Instagram, TikTok et page entreprise LinkedIn + 15 photos professionnelles.",
+      en: "Everything in Essentials + Instagram, TikTok and LinkedIn Company Page + 15 professional photos.",
+    },
+    regular: { fr: "95 000 FCFA", en: "95,000 FCFA" },
+    launch: { fr: "75 000 FCFA", en: "75,000 FCFA" },
+    recommended: true,
+  },
+  {
+    title: {
+      fr: "Pack Complet — Avoir votre propre vitrine en ligne",
+      en: "Complete Pack — Have your own online storefront",
+    },
+    detail: {
+      fr: "Tout le Pack Pro + site web d'une page (nom de domaine inclus la 1re année).",
+      en: "Everything in Pro + a one-page website (domain name included for the first year).",
+    },
+    regular: { fr: "165 000 FCFA", en: "165,000 FCFA" },
+    launch: { fr: "125 000 FCFA", en: "125,000 FCFA" },
+  },
+];
+
+export const starterOffers = [
+  {
+    title: { fr: "Fiche d'établissement Google seule", en: "Google Business Profile only" },
+    regular: { fr: "30 000 FCFA", en: "30,000 FCFA" },
+    launch: { fr: "22 500 FCFA", en: "22,500 FCFA" },
+  },
+  {
+    title: {
+      fr: "Site web d'une page seul (domaine inclus la 1re année)",
+      en: "One-page website only (domain included for the first year)",
+    },
+    regular: { fr: "120 000 FCFA", en: "120,000 FCFA" },
+    launch: { fr: "95 000 FCFA", en: "95,000 FCFA" },
+  },
+];
+
 export const launchPriceItems = [
-  { code: "01", pillar: { fr: "Conseil", en: "Consulting" }, service: { fr: "Plan d'affaires", en: "Business plan" }, regular: { fr: "À partir de 150 000", en: "From 150,000" }, launch: { fr: "À partir de 100 000", en: "From 100,000" } },
+  { code: "01", pillar: { fr: "Conseil", en: "Consulting" }, service: { fr: "Plan d'affaires", en: "Business plan" }, regular: { fr: "Sur devis", en: "Quote on request" }, launch: { fr: "Sur devis", en: "Quote on request" } },
   { code: "01", pillar: { fr: "Conseil", en: "Consulting" }, service: { fr: "Note conceptuelle ou proposition de projet", en: "Concept note or project proposal" }, regular: { fr: "À partir de 75 000", en: "From 75,000" }, launch: { fr: "À partir de 60 000", en: "From 60,000" } },
   { code: "01", pillar: { fr: "Conseil", en: "Consulting" }, service: { fr: "Lancement d'entreprise A à Z · Diagnostic financier · Diagnostic IA & automatisation", en: "Business launch A to Z · Financial diagnostic · AI & automation diagnostic" }, regular: { fr: "Sur devis", en: "Quoted" }, launch: { fr: "Sur devis", en: "Quoted" } },
   { code: "01", pillar: { fr: "Conseil", en: "Consulting" }, service: { fr: "Construction de A à Z", en: "Construction from A to Z" }, regular: { fr: "Sur devis", en: "Quoted" }, launch: { fr: "Sur devis", en: "Quoted" } },
@@ -827,18 +883,36 @@ export const launchPriceItems = [
   { code: "02", pillar: { fr: "Formation", en: "Training" }, service: { fr: "Pack Carrière (Essentiel · Pro · Complet)", en: "Career Pack (Essentiel · Pro · Complet)" }, regular: { fr: "Sur demande", en: "On request" }, launch: { fr: "Sur demande", en: "On request" } },
   { code: "02", pillar: { fr: "Formation", en: "Training" }, service: { fr: "Programmes d'employabilité (organisations)", en: "Employability programs (organizations)" }, regular: { fr: "Sur devis", en: "Quoted" }, launch: { fr: "Sur devis", en: "Quoted" } },
   { code: "02", pillar: { fr: "Formation", en: "Training" }, service: { fr: "Anglais professionnel (coaching individuel, programmes pour équipes)", en: "Professional English (one-to-one coaching, team programs)" }, regular: { fr: "Sur devis", en: "Quoted" }, launch: { fr: "Sur devis", en: "Quoted" } },
-  { code: "03", pillar: { fr: "Numérique", en: "Digital" }, service: { fr: "Pack Visible (Essentiel · Pro · Complet)", en: "Get found pack (Essentiel · Pro · Complet)" }, regular: { fr: "Sur demande", en: "On request" }, launch: { fr: "Sur demande", en: "On request" } },
+  ...packVisibleOffers.map((offer) => ({
+    code: "03",
+    pillar: { fr: "Numérique", en: "Digital" },
+    service: offer.title,
+    regular: offer.regular,
+    launch: offer.launch,
+  })),
+  ...starterOffers.map((offer) => ({
+    code: "03",
+    pillar: { fr: "Numérique", en: "Digital" },
+    service: offer.title,
+    regular: offer.regular,
+    launch: offer.launch,
+  })),
   { code: "03", pillar: { fr: "Numérique", en: "Digital" }, service: { fr: "Suivi mensuel des réseaux sociaux", en: "Monthly social media management" }, regular: { fr: "Sur demande", en: "On request" }, launch: { fr: "Sur demande", en: "On request" } },
   { code: "03", pillar: { fr: "Numérique", en: "Digital" }, service: { fr: "Sites web et applications web (PWA)", en: "Websites and web apps (PWA)" }, regular: { fr: "Sur devis", en: "Quoted" }, launch: { fr: "Sur devis", en: "Quoted" } },
-  { code: "03", pillar: { fr: "Numérique", en: "Digital" }, service: { fr: "Logo", en: "Logo" }, regular: { fr: "25 000", en: "25,000" }, launch: { fr: "15 000", en: "15,000" } },
+  { code: "03", pillar: { fr: "Numérique", en: "Digital" }, service: { fr: "Logo", en: "Logo" }, regular: { fr: "Sur devis", en: "Quote on request" }, launch: { fr: "Sur devis", en: "Quote on request" } },
 ];
+
+export const launchPriceTerms = {
+  fr: "Prix de lancement valables jusqu'au 30 avril 2027 ou pour les 10 premiers clients, au premier des deux termes. Même prix au comptant ou en deux fois : 40 % à la commande, 60 % à la livraison. Aucune majoration en cas de retard. Frais de transfert mobile money à la charge du client.",
+  en: "Launch prices valid until April 30, 2027, or for the first 10 clients, whichever comes first. Same price paid at once or in two parts: 40% at order, 60% at delivery. No surcharge for late payment. Mobile-money transfer fees are paid by the client.",
+};
 
 export const launchPriceLabels = {
   eyebrow: { fr: "Prix en FCFA", en: "Prices in FCFA" },
   title: { fr: "Prix de lancement", en: "Launch prices" },
   validUntil: {
-    fr: "Prix de lancement jusqu'au 31 décembre 2026",
-    en: "Launch prices through 31 December 2026",
+    fr: "Prix de lancement valables jusqu'au 30 avril 2027 ou pour les 10 premiers clients, au premier des deux termes",
+    en: "Launch prices valid through April 30, 2027, or for the first 10 clients, whichever comes first",
   },
   service: { fr: "Service", en: "Service" },
   code: { fr: "Pilier", en: "Pillar" },
@@ -859,8 +933,7 @@ export const launchPriceLabels = {
       en: "Prices are in CFA francs and confirmed before work begins.",
     },
     {
-      fr: "Moins de 25 000 FCFA : paiement à la livraison. À partir de 25 000 FCFA : acompte de 40 % à la commande, solde de 60 % à la livraison.",
-      en: "Under 25,000 FCFA: payment on delivery. From 25,000 FCFA: 40% deposit on order, 60% balance on delivery.",
+      ...launchPriceTerms,
     },
     {
       fr: "Paiement par Orange Money, Wave, Moov Money, virement ou dépôt bancaire, ou en espèces.",
@@ -923,8 +996,7 @@ export const businessPage = {
     {
       title: { fr: "Plan d'affaires (business plan)", en: "Business plan" },
       detail: { fr: "Prêt pour une banque, un concours ou un bailleur, avec prévisions financières", en: "Prepared for a bank, competition, or funder, with financial projections" },
-      regular: { fr: "À partir de 150 000", en: "From 150,000" },
-      price: { fr: "À partir de 100 000", en: "From 100,000" },
+      price: { fr: "Sur devis", en: "Quote on request" },
     },
     {
       title: { fr: "Note conceptuelle ou proposition de projet", en: "Concept note or project proposal" },
